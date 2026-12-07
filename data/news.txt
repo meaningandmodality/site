@@ -9,7 +9,7 @@
 
 # top of site, newest
 
-ELM proceedings | 12/06/2026 | Two papers from the Meaning and Modality Lab investigating symbolic and iconic meaning are coming out in this year's proceedings of Experiments in Linguistic Meaning (ELM): Yiqian Wang, Chloe Frey, Nozomi Tomita and Kathryn Davidson contributed ``Pragmatic potential of iconic co-speech gestures: Contrastive inferences across languages and modalities'' and Natasha Thalluri and Kathryn Davidson contributed ``Signatures of Comparison'' - find them on our Publications page. | mms.jpg | alt= | news_link=https://meaningandmodality.github.io/site/?page=publications
+Experiments in Linguistic Meaning | 12/06/2026 | Many lab members past and present were at Experiments in Linguistic Meaning (ELM) 4 at Penn, and two of our papers investigating symbolic and iconic meaning are coming out in this year's proceedings: Yiqian Wang, Chloe Frey, Nozomi Tomita and Kathryn Davidson contributed ``Pragmatic potential of iconic co-speech gestures: Contrastive inferences across languages and modalities'' and Natasha Thalluri and Kathryn Davidson contributed ``Signatures of Comparison'' - find them on our Publications page. | 2026ELM.jpg | alt= | news_link=https://meaningandmodality.github.io/site/?page=publications
 
 MMLab profiled in THURJ | 10/13/2026 | The Meaning and Modality Lab was featured in a recent article in The Harvard Undergraduate Research Journal written by Spring '26 LING 10 student Caroline Song. It's so great to see the problem of experimentally and theoretically investigating ``meaning'' profiled in this way, we hope it allows others to read more about what we do! | thurj-logo.jpg | alt= | news_link=https://www.thurj.com/spring-2026-research/song
 
